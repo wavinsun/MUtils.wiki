@@ -1,1 +1,2 @@
-Welcome to the OApp wiki!
+* The package of "cn.o.app" is the major package of OApp.
+* OAppDemo may bring the reference to you.
